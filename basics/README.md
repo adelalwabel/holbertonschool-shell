@@ -27,3 +27,5 @@
 12-file_type: Prints the type of the file /tmp/iamafile.
 
 13-symbolic_link: Creates a symbolic link to /bin/ls named __ls__.
+
+14-copy_html: Copies new or updated HTML files to the parent directory.
