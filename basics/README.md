@@ -4,10 +4,12 @@
 
 1-listit: Displays the contents of the current directory.
 
-2-2-bring_me_home: changing the working directory to the user's home directory.
+2-bring_me_home: changing the working directory to the user's home directory.
 
-3-3-listfiles: Display current directory contents in a long format.
+3-listfiles: Display current directory contents in a long format.
 
-4-4-listmorefiles: Display current directory contents, including hidden files.
+4-listmorefiles: Display current directory contents, including hidden files.
 
-5-5-listfilesdigitonly: Display current directory contents, including long format, with user and group IDs displayed numerically, and hidden files.
+5-listfilesdigitonly: Display current directory contents, including long format, with user and group IDs displayed numerically, and hidden files.
+
+6-firstdirectory: Create a script that creates a directory named my_first_directory in the /tmp/ directory.
