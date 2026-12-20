@@ -31,3 +31,5 @@
 14-copy_html: Copies new or updated HTML files to the parent directory.
 
 15-lets_move: Moves files beginning with an uppercase letter to /tmp/u.
+
+16-clean_emacs: Deletes files ending with the character ~ in the current directory.
