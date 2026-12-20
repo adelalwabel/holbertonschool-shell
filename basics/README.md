@@ -5,3 +5,5 @@
 1-listit: Displays the contents of the current directory.
 
 2-2-bring_me_home: changing the working directory to the user's home directory.
+
+3-3-listfiles: Display current directory contents in a long format.
