@@ -23,3 +23,5 @@
 10-back: Write a script that changes the working directory to the previous one.
 
 11-lists: List contents of current, parent and boot directories.
+
+12-file_type: Prints the type of the file /tmp/iamafile.
