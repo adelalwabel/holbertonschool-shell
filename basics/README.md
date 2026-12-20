@@ -33,3 +33,5 @@
 15-lets_move: Moves files beginning with an uppercase letter to /tmp/u.
 
 16-clean_emacs: Deletes files ending with the character ~ in the current directory.
+
+17-tree: Creates nested directories welcome/to/school in the current directory.
