@@ -11,3 +11,5 @@
 5-Execute: Write a script that adds execute permission to the owner of the file hello.
 
 6-Multiple permissions: Adds execute permission to the owner and group, and read permission to others.
+
+7-everybody: Adds execute permission to the owner, group and others.
