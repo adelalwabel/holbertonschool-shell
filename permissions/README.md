@@ -29,3 +29,5 @@
 14-change_owner_and_group: Changes the owner to vincent and the group to staff for all matching files and directories.
 
 15-symbolic_link_permissions: Changes the owner and group of the symbolic link _hello.
+
+16-if_only: Changes the owner of hello to vincent only if its current owner is guillaume.
