@@ -4,8 +4,10 @@
 
 2-groupd: Write a script that prints all the groups the current user is part of.
 
-3. New owner: Write a script that changes the owner of the file hello to the user betty.
+3-New owner: Write a script that changes the owner of the file hello to the user betty.
 
 4-empty: Creates an empty file named hello.
 
-5. Execute: Write a script that adds execute permission to the owner of the file hello.
+5-Execute: Write a script that adds execute permission to the owner of the file hello.
+
+6-Multiple permissions: Adds execute permission to the owner and group, and read permission to others.
