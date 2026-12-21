@@ -13,3 +13,5 @@
 6-Multiple permissions: Adds execute permission to the owner and group, and read permission to others.
 
 7-everybody: Adds execute permission to the owner, group and others.
+
+8-James_Bond: Sets the file hello permissions to 007.
