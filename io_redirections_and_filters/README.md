@@ -18,3 +18,5 @@
 
 - 8-cwd_state: Saves the current directory listing to ls_cwd_content.
 
+- 9-duplicate_last_line: Duplicates the last line of the file iacta.
+
