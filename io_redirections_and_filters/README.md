@@ -16,3 +16,5 @@
 
 - 7-file: Creates a file with a special filename containing Best School.
 
+- 8-cwd_state: Saves the current directory listing to ls_cwd_content.
+
