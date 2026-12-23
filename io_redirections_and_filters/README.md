@@ -29,3 +29,4 @@
 15-countthatword: Counts lines containing bin in /etc/passwd.
 16-whatsnext: Displays lines containing root and the three lines after each match.
 17-hidethisword: Displays lines that do not contain bin in /etc/passwd.
+18-letteronly: Displays lines starting with a letter in /etc/ssh/sshd_config.
