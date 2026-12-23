@@ -22,3 +22,5 @@
 
 - 10-no_more_js: Deletes all regular JavaScript files in the current directory and its subdirectories.
 
+- 11-directories: Counts directories and subdirectories, including hidden ones, excluding the current and parent directories.
+
