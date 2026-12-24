@@ -11,3 +11,4 @@
 - 10-love_exponent_breath: Raises BREATH to the power of LOVE.
 - 11-binary_to_decimal: Converts a number from binary to decimal.
 - 12-combinations: Prints all two-letter combinations except oo.
+- 13-print_float: Prints NUM with two decimal places.
